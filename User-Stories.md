@@ -81,3 +81,40 @@ via a signup form**, so that I can **access Airgng**.
    - **When** I refresh the homepage at the `/` route
    - **Then** I will still be logged in
 
+## Reviews
+
+As a **logged-in user**, I want to **leave a review on an activity**, so that I can **share my opinion on the activity.**.
+
+As a **unauthenticated user**, I want to **view the reviews of other users**, so that I can **read other people's experiences**.
+
+### Review Questions
+
+- Can any user leave a review?
+  - Only logged-in users are able to leave a review.
+- What happens if an unauthenticated user tries to leave a review?
+  - The form is not available until a user is logged in.
+- Can any user see a review?
+  - Yes, all users have access to this functionality
+- How does a logged-in user leave a review?
+  - There will be a form for the user to fill out and a submit button.
+- Can the user make more than one review per ativity?
+  -No the user can leave one review per activity.
+- How will a user know that the comment has been submitted?
+  - An AJAX call will be made and a review will be displayed under the comment.
+
+### Review Acceptance Criteria
+
+1. **Given** that I am an unauthenticated user on the site
+
+   - **When** I want to leave a review on an activity
+   - **Then** I must sign up or log in
+
+2. **Given** that I am a logged-in user on the site
+
+   - **When** I want to leave a review on an activity
+   - **Then** I can fill in the form on the activity page and click submit when the review has been written
+
+3. **Given** that I am a logged-in user on the site
+   - **When** I have typed a review and clicked submit
+   - **Then** the reply will appear in the reviews thread
+
