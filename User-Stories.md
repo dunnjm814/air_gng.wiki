@@ -98,7 +98,7 @@ As a **unauthenticated user**, I want to **view the reviews of other users**, so
 - How does a logged-in user leave a review?
   - There will be a form for the user to fill out and a submit button.
 - Can the user make more than one review per ativity?
-  -No the user can leave one review per activity.
+  - No the user can leave one review per activity.
 - How will a user know that the comment has been submitted?
   - An AJAX call will be made and a review will be displayed under the comment.
 
