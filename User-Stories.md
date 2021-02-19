@@ -83,7 +83,7 @@ via a signup form**, so that I can **access Airgng**.
 
 ## Reviews
 
-As a **logged-in user**, I want to **leave a review on an activity**, so that I can **share my opinion on the activity.**.
+As a **logged-in user**, I want to **leave a review on an activity**, so that I can **share my opinion on the activity.**
 
 As a **unauthenticated user**, I want to **view the reviews of other users**, so that I can **read other people's experiences**.
 
