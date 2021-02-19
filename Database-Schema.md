@@ -1,9 +1,53 @@
 # Database
 
 ### Users
-|**Column name**|**data type**|**details**               |
-|---------------|-------------|--------------------------|
-|`id`           | integer     |not null, primary key     |
-|`userName`     |string       |not null, unique          |
-|`email`        |string       |not null, unique          |
-|`hashPass`     |string       |not null, unique          |
+| Column Name | Data Type | Constraints      |
+|-------------|-----------|------------------|
+| `id`          | int       | pk               |
+| `full_name`   | varchar   | not null, unique |
+| `user_name`   | varchar   | not null, unique |
+| `email`       | varchar   | not null, unique |
+| `hashpass`    | varchar   | not null, unique |
+| `profile_pic` | varchar   |                  |
+
+### Aircraft_Services
+| Column Name         | Data Type | Constraints |
+|---------------------|-----------|-------------|
+| `id`                  | int       | pk          |
+| `business_name`       | varchar   | not null    |
+| `image_link`          | varchar   | not null    |
+| `service_description` | varchar   |             |
+| `aircraft_type`       | type      | not null    |
+| `location`            | varchar   | not null    |
+
+### Booking
+| Column Name          | Data Type | Constraints |
+|----------------------|-----------|-------------|
+| `id`                  | int       | pk          |
+| `book_date`            | date      | not null    |
+| `book_time`            | time      | not null    |
+| `user_id`              | int       | fk          |
+| `service_id` | int       | fk          |
+  * `user_id` references User.id on Users table
+  * `service_id` references Aircraft_Services.id
+
+### Reviews
+| Column Name | Data Type | Constraints |
+|-------------|-----------|-------------|
+| `id`          | int       | pk          |
+| `rate`        | int       | not null    |
+| `title`       | varchar   | not null    |
+| `comment`     | text      |             |
+| `user_id`     | int       | fk          |
+| `service_id`  | int       | fk          |
+  * `user_id` references User.id on Users table
+  * `service_id` references Aircraft_Services.id
+
+### Wish_List
+| Column Name | Data Type | Constraints |
+|-------------|-----------|-------------|
+| `id`          | int       | pk          |
+| `user_id`     | int       | fk          |
+| `service_id`  | int       | fk          |
+  * `user_id` references User.id on Users table
+  * `service_id` references Aircraft_Services.id
