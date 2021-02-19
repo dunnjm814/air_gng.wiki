@@ -51,3 +51,5 @@
 | `service_id`  | int       | fk          |
   * `user_id` references User.id on Users table
   * `service_id` references Aircraft_Services.id
+
+![Untitled](https://user-images.githubusercontent.com/71041585/108565257-9d679d00-72c1-11eb-83a9-b884e72c6b23.png)
