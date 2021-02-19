@@ -19,10 +19,7 @@ a form**, so that I can **access my private information**.
   - Display the message ```Invalid Login :( please try again.```
 - What happens if the user enters the wrong password?
   - Display the message ```Invalid Login :( please try again.```
-- Should this story include allowing a user to reset their password?
-  - Not yet -- maybe in a future story
-- Should logging in use session-based or use token-based authentication?
-  - We will use token-based auth for now
+
 
 ### Acceptance Criteria
 
@@ -51,7 +48,7 @@ a form**, so that I can **access my private information**.
 ## Signup
 
 As an **unauthorized user**, I want to **be able to sign up for the website
-via a signup form**, so that I can **access Bluebird**.
+via a signup form**, so that I can **access Airgng**.
 
 ### Questions
 
