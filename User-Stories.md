@@ -81,6 +81,35 @@ via a signup form**, so that I can **access Airgng**.
    - **When** I refresh the homepage at the `/` route
    - **Then** I will still be logged in
 
+## Aircraft Services
+
+As a **logged-out user**, I want to **see all the aircraft services as a grid on the homepage**, so that I can **navigate more easily to the service I am interested in**.
+
+### Aircraft Services Questions
+
+- Who will be able to search services?
+  - Everyone regardless of authentication.
+- What route will be use for Services?
+  - The route would be /home to get to the activity page.
+- How will the services look on the page?
+  - The services will be displayed in a column grid with an image and a title/subheading/review count.
+
+### Aircraft Services Acceptance Criteria
+
+1. **Given** that I am a user on the site
+
+   - **When** I want to find a service
+   - **Then** I will use the home page to navigate to the service I am interested in
+
+2. **Given** that I am a user on the site
+
+   - **When** I want to find a service by location or name
+   - **Then** I will use the search feature
+
+3. **Given** that I am a user on the site
+   - **When** a service page is opened
+   - **Then** it will display the service title, the images of the service, the description, and all user reviews.
+
 ## Reviews
 
 As a **logged-in user**, I want to **leave a review on an activity**, so that I can **share my opinion on the activity.**
