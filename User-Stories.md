@@ -130,6 +130,10 @@ As a **unauthenticated user**, I want to **view the reviews of other users**, so
   - No the user can leave one review per activity.
 - How will a user know that the comment has been submitted?
   - An AJAX call will be made and a review will be displayed.
+- Can a user edit a review?
+  - Yes, an authenticated user can edit a review by clicking the edit button.
+- Can a user delete a review?
+  - Yes, an authenticated user can delete a review by clicking the delete button. 
 
 ### Review Acceptance Criteria
 
@@ -146,6 +150,14 @@ As a **unauthenticated user**, I want to **view the reviews of other users**, so
 3. **Given** that I am a logged-in user on the site
    - **When** I have typed a review and clicked submit
    - **Then** the reply will appear in the reviews thread
+
+4. **Given** that I am a logged-in user on the site
+   - **When** I have typed a review and clicked the edit button
+   - **Then** the text box will appear with the previous review
+
+4. **Given** that I am a logged-in user on the site
+   - **When** I have typed a review and clicked the delete button
+   - **Then** the review will be deleted from the reviews thread
 
 ### Booking
 
