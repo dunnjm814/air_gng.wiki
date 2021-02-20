@@ -129,7 +129,7 @@ As a **unauthenticated user**, I want to **view the reviews of other users**, so
 - Can the user make more than one review per ativity?
   - No the user can leave one review per activity.
 - How will a user know that the comment has been submitted?
-  - An AJAX call will be made and a review will be displayed under the comment.
+  - An AJAX call will be made and a review will be displayed.
 
 ### Review Acceptance Criteria
 
