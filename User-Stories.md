@@ -147,3 +147,61 @@ As a **unauthenticated user**, I want to **view the reviews of other users**, so
    - **When** I have typed a review and clicked submit
    - **Then** the reply will appear in the reviews thread
 
+### Booking
+
+- Can any user create a new booking?
+  - Only logged in users can book a reservation.
+- Unauthorized user attempts to book a reservation?
+  - User will be redirected to the login form.
+- How can a user create a booking?
+  1. from a Aircraft service route, available slots will be displayed.
+  2. a user will select a date and time frame from a calender.
+  3. confirm reservation on click.
+  4. redirect back to service page.
+  5. **Bonus** Confirmation of reservation sent to user email
+
+### Booking Acceptance Criteria
+
+1. **Given** that I am an unauthenticated user on the site
+
+   - **When** I want to book a reservation for a service
+   - **Then** I must sign up or log in
+
+2. **Given** that I am a logged-in user on the site
+
+  - **When** I click book a glide
+  - **Then** I will see a calender where I may select a date and time frame for my reservation
+
+3. **Given** I have just booked a reservation for a flight service
+
+  - **When** I click confirm my booking
+  - **Then** I will be redirected back to service page
+  - **Bonus** I will receive an email with my booking confirmation
+
+### Wish List
+
+- How can a user create a wish list?
+  - A logged in user can view aircraft services and click 'add to wishlist'
+- What can a user do with their wish list?
+  - A user can use their wishlist to save for future access.
+- Can a user book a reservation for another user as a gift?
+  - Yes, users can put in reservations for other users.
+- Where can a user find their/other users wishlist?
+  - on the user profile.
+
+### Wish List Acceptance Criteria
+
+1. **Given** that I am a authenticated user on the site
+
+  - **When** I click 'add to wishlist' on a service page
+  - **Then** A link to this service page will appear under the wishlist section of their profile page
+
+2. **Given** that I have a wishlist with services in it
+
+  - **When** I click on a service within my wishlist
+  - **Then** Myself, or a another user, may create a booking for this service.
+
+3. **Given** That I am a logged in user on the site
+
+  - **When** I navigate to my profile
+  - **Then** I will be able to see my wishlist
