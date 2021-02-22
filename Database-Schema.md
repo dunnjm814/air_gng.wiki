@@ -4,11 +4,13 @@
 | Column Name | Data Type | Constraints      |
 |-------------|-----------|------------------|
 | `id`          | int       | pk               |
-| `full_name`   | varchar   | not null, unique |
+| `first_name`   | varchar   | not null      |
+|`last_name     | varchar   | not null        |
 | `user_name`   | varchar   | not null, unique |
 | `email`       | varchar   | not null, unique |
 | `hashpass`    | varchar   | not null, unique |
 | `profile_pic` | varchar   |                  |
+|`phone_number` | int       | unique           |
 
 ### Aircraft_Services
 | Column Name         | Data Type | Constraints |
