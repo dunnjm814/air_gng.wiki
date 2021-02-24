@@ -15,16 +15,18 @@
 ### Aircraft_Services
 | Column Name         | Data Type | Constraints |
 |---------------------|-----------|-------------|
-| `id`                  | int       | pk          |
-| `business_name`       | varchar   | not null    |
-| `image_link`          | varchar   | not null    |
-| `service_description` | varchar   |             |
-| `aircraft_type`       | type      | not null    |
-| `address`            | varchar   | not null    |
-| `city`              | varchar    | not null    |
-|`state`               | varchar    | not null    |
-| `longitude`           | float     | not null    |
-| `latitude`            | float     | not null    |
+| `id`                  | int       | pk        |
+| `business_name`       | varchar   | not null  |
+| `biz_image`           | varchar   | not null  |
+| `description`         | varchar   |           |
+| `aircraft`            | type      | not null  |
+| `address`             | varchar   | not null  |
+| `city`                | varchar   | not null  |
+| `state`               | varchar   | not null  |
+| `zip_code`            | integer   | not null  |
+| `phone_number`        | varchar   | not null  |
+| `lng`                 | float     | not null  |
+| `lat`                 | float     | not null  |
 
 ### Booking
 | Column Name          | Data Type | Constraints |
