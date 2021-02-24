@@ -5,7 +5,7 @@
 |-------------|-----------|------------------|
 | `id`          | int       | pk               |
 | `first_name`   | varchar   | not null      |
-|`last_name     | varchar   | not null        |
+|`last_name`     | varchar   | not null        |
 | `user_name`   | varchar   | not null, unique |
 | `email`       | varchar   | not null, unique |
 | `hashpass`    | varchar   | not null, unique |
@@ -20,7 +20,11 @@
 | `image_link`          | varchar   | not null    |
 | `service_description` | varchar   |             |
 | `aircraft_type`       | type      | not null    |
-| `location`            | varchar   | not null    |
+| `address`            | varchar   | not null    |
+| `city`              | varchar    | not null    |
+|`state`               | varchar    | not null    |
+| `longitude`           | float     | not null    |
+| `latitude`            | float     | not null    |
 
 ### Booking
 | Column Name          | Data Type | Constraints |
@@ -29,7 +33,7 @@
 | `book_date`            | date      | not null    |
 | `book_time`            | time      | not null    |
 | `user_id`              | int       | fk          |
-| `service_id` | int       | fk          |
+| `service_id`           | int       | fk          |
   * `user_id` references User.id on Users table
   * `service_id` references Aircraft_Services.id
 
