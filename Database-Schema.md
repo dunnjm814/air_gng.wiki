@@ -55,6 +55,8 @@
 | Column Name | Data Type | Constraints |
 |-------------|-----------|-------------|
 | `id`          | int       | pk          |
+| `title`       | varchar   | not null    |
+| `description`     | text      |             |
 | `user_id`     | int       | fk          |
 | `service_id`  | int       | fk          |
   * `user_id` references User.id on Users table
